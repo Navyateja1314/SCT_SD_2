@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+     
+    <div class="container">
+       <h2>Guess The Number</h2> 
+
+      <input type="number" id="number" placeholder="Enter Your Guess" autocomplete="off">
+      <button id="restart"  style="display:none;">Restart</button>
+      <button id="submit" >Submit</button>
+       
+       <p>Previous Guess: <span id="lastGuess"></span></p>
+       <p>Guess Remaining: <span id="guessremaining">10</span></p>
+       <h3 id="hint"></h3>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+body {
+  font-family:  'Orbitron', sans-serif;
+  background: #E0F7FA;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+}
+
+.container {
+  background: #B2EBF2;
+  padding: 20px;
+  box-shadow: 25px 20px 25px rgba(6, 60, 74, 0.2);
+  text-align: center;
+}
+
+button {
+    font-size: 15px;
+    background: #018575;
+    padding: 8px;
+    border-radius: 6px;
+    margin: 3px;
+    width: 30%;
+}
+h2, p {
+   color : #1B1B1B; 
+}
+input{
+  padding: 8px;
+  margin: 5px;
+  width: 90%;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border-color:#8ce0eb ;
+}
